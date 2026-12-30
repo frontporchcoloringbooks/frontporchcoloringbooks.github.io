@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://frontporchcoloringbooks.github.io/sitemap.xml
